@@ -1,0 +1,24 @@
+.box{
+  background-color: blue;
+  padding: 10px;
+}
+
+p{
+  color: yellow;
+  margin: 0;
+}
+
+.white{
+  color: white;
+}
+.inner-box{
+  background-color: red;
+}
+
+#full{
+  background-color: purple;
+}
+
+html{
+  margin: 10px;
+}
